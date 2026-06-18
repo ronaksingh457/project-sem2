@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Luminary Studio — A creative digital agency crafting extraordinary digital experiences." />
+  <title>Luminary Studio | Creative Digital Agency</title>
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== PAGE LOADER ===================== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-logo">L</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header id="navbar">
+    <nav class="nav-container" role="navigation" aria-label="Main navigation">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Luminary Studio home">
+        Luminary<span>.</span>
+      </a>
+
+      <!-- Desktop nav links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#services"  class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#testimonials" class="nav-link">Clients</a></li>
+        <li><a href="#contact"   class="nav-link nav-cta">Let's Talk</a></li>
+      </ul>
+
+      <!-- Mobile hamburger button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile drawer menu -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" hidden>
+      <ul role="list">
+        <li><a href="#about"        class="mobile-link">About</a></li>
+        <li><a href="#services"     class="mobile-link">Services</a></li>
+        <li><a href="#portfolio"    class="mobile-link">Work</a></li>
+        <li><a href="#testimonials" class="mobile-link">Clients</a></li>
+        <li><a href="#contact"      class="mobile-link">Let's Talk</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero" aria-label="Hero section">
+      <!-- Decorative grain overlay -->
+      <div class="hero-grain" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Eyebrow label -->
+        <p class="hero-eyebrow reveal-up">Est. 2019 · London &amp; Remote</p>
+
+        <!-- Main headline with JS typing effect target -->
+        <h1 class="hero-title reveal-up delay-1">
+          We craft digital<br />
+          <em id="typed-text"></em><span class="cursor" aria-hidden="true">|</span>
+        </h1>
+
+        <p class="hero-subtitle reveal-up delay-2">
+          Luminary Studio is a boutique creative agency specialising in brand identity,
+          web design, and motion — built for founders who refuse to be ordinary.
+        </p>
+
+        <div class="hero-actions reveal-up delay-3">
+          <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+          <a href="#contact"   class="btn btn-ghost">Start a Project →</a>
+        </div>
+      </div>
+
+      <!-- Decorative floating shapes -->
+      <div class="hero-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT / STATS ===================== -->
+    <section id="about" class="about section-pad" aria-label="About us">
+      <div class="container">
+        <div class="about-grid">
+
+          <!-- Left: text -->
+          <div class="about-text">
+            <span class="section-label reveal-up">Who We Are</span>
+            <h2 class="section-title reveal-up delay-1">
+              Obsessively crafted<br /><em>digital presence</em>
+            </h2>
+            <p class="about-body reveal-up delay-2">
+              We're a small, focused team of designers and developers who believe the internet
+              deserves better aesthetics. Every pixel we push is intentional. Every line of code
+              is considered. We partner with ambitious brands to build things worth remembering.
+            </p>
+            <a href="#contact" class="btn btn-primary reveal-up delay-3">Work with us</a>
+          </div>
+
+          <!-- Right: stats -->
+          <div class="about-stats">
+            <div class="stat-card reveal-up delay-1">
+              <span class="stat-number" data-target="120">0</span>
+              <span class="stat-suffix">+</span>
+              <p class="stat-label">Projects Delivered</p>
+            </div>
+            <div class="stat-card reveal-up delay-2">
+              <span class="stat-number" data-target="98">0</span>
+              <span class="stat-suffix">%</span>
+              <p class="stat-label">Client Satisfaction</p>
+            </div>
+            <div class="stat-card reveal-up delay-3">
+              <span class="stat-number" data-target="5">0</span>
+              <span class="stat-suffix">★</span>
+              <p class="stat-label">Average Rating</p>
+            </div>
+            <div class="stat-card reveal-up delay-4">
+              <span class="stat-number" data-target="6">0</span>
+              <span class="stat-suffix">yrs</span>
+              <p class="stat-label">In the Industry</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="services section-pad" aria-label="Our services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">What We Do</span>
+          <h2 class="section-title reveal-up delay-1">Services built<br /><em>for impact</em></h2>
+        </div>
+
+        <!-- Service cards grid — JS adds tilt effect -->
+        <div class="services-grid">
+
+          <article class="service-card reveal-up delay-1" data-tilt>
+            <div class="service-icon" aria-hidden="true">✦</div>
+            <h3>Brand Identity</h3>
+            <p>Logos, colour systems, typography scales, and brand guidelines that make you instantly recognisable.</p>
+            <span class="card-tag">Strategy · Visual</span>
+          </article>
+
+          <article class="service-card reveal-up delay-2" data-tilt>
+            <div class="service-icon" aria-hidden="true">◈</div>
+            <h3>Web Design &amp; Dev</h3>
+            <p>High-performance, pixel-perfect websites and web apps — from concept to live deployment.</p>
+            <span class="card-tag">Design · Code</span>
+          </article>
+
+          <article class="service-card reveal-up delay-3" data-tilt>
+            <div class="service-icon" aria-hidden="true">◎</div>
+            <h3>Motion &amp; Animation</h3>
+            <p>Scroll-driven animations, micro-interactions, and cinematic brand films that stop the scroll.</p>
+            <span class="card-tag">Motion · Film</span>
+          </article>
+
+          <article class="service-card reveal-up delay-4" data-tilt>
+            <div class="service-icon" aria-hidden="true">⬡</div>
+            <h3>UX Strategy</h3>
+            <p>User research, wireframing, prototyping, and usability testing to validate before you build.</p>
+            <span class="card-tag">Research · UX</span>
+          </article>
+
+          <article class="service-card reveal-up delay-5" data-tilt>
+            <div class="service-icon" aria-hidden="true">◇</div>
+            <h3>E-commerce</h3>
+            <p>Conversion-optimised online stores built on modern platforms, tailored to your product.</p>
+            <span class="card-tag">Commerce · Growth</span>
+          </article>
+
+          <article class="service-card reveal-up delay-6" data-tilt>
+            <div class="service-icon" aria-hidden="true">✿</div>
+            <h3>Creative Consulting</h3>
+            <p>Monthly retainers for ongoing creative direction, content, and brand evolution.</p>
+            <span class="card-tag">Direction · Advisory</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio" class="portfolio section-pad" aria-label="Portfolio">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">Selected Work</span>
+          <h2 class="section-title reveal-up delay-1">Projects that<br /><em>define us</em></h2>
+        </div>
+
+        <!-- Filter tabs — JS handles active state & filtering -->
+        <div class="portfolio-filters reveal-up delay-2" role="tablist" aria-label="Portfolio filter">
+          <button class="filter-btn active" data-filter="all"       role="tab" aria-selected="true">All</button>
+          <button class="filter-btn"        data-filter="branding"  role="tab" aria-selected="false">Branding</button>
+          <button class="filter-btn"        data-filter="web"       role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn"        data-filter="motion"    role="tab" aria-selected="false">Motion</button>
+        </div>
+
+        <!-- Portfolio grid -->
+        <div class="portfolio-grid" id="portfolio-grid">
+
+          <article class="portfolio-item reveal-up" data-category="branding">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#1a1a2e,#c9a84c);" aria-hidden="true">
+              <span class="portfolio-placeholder">Aether Co.</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Aether Co.</h3>
+              <p>Brand Identity · 2024</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item reveal-up delay-1" data-category="web">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#0d2137,#e8c97e);" aria-hidden="true">
+              <span class="portfolio-placeholder">Vessel Market</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Vessel Market</h3>
+              <p>Web Design &amp; Dev · 2024</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item reveal-up delay-2" data-category="motion">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#1c0b2b,#b8a9c9);" aria-hidden="true">
+              <span class="portfolio-placeholder">Nocturn Films</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Nocturn Films</h3>
+              <p>Motion &amp; Brand · 2023</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item reveal-up delay-1" data-category="branding">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#0b1f0f,#9dd49a);" aria-hidden="true">
+              <span class="portfolio-placeholder">Verdant Labs</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Verdant Labs</h3>
+              <p>Brand Identity · 2023</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item reveal-up delay-2" data-category="web">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#1f1108,#d4956a);" aria-hidden="true">
+              <span class="portfolio-placeholder">Solis Space</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Solis Space</h3>
+              <p>Web Design · 2023</p>
+            </div>
+          </article>
+
+          <article class="portfolio-item reveal-up delay-3" data-category="motion">
+            <div class="portfolio-img" style="background: linear-gradient(135deg,#150d27,#7ec8e3);" aria-hidden="true">
+              <span class="portfolio-placeholder">Drift Studio</span>
+            </div>
+            <div class="portfolio-info">
+              <h3>Drift Studio</h3>
+              <p>Motion &amp; UX · 2022</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="testimonials section-pad" aria-label="Client testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label reveal-up">Kind Words</span>
+          <h2 class="section-title reveal-up delay-1">What clients<br /><em>say about us</em></h2>
+        </div>
+
+        <!-- Slider — JS controls navigation -->
+        <div class="testimonial-slider" aria-live="polite">
+          <div class="testimonial-track" id="testimonial-track">
+
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">"Luminary didn't just build us a website — they built us a presence. The attention to detail was unlike anything we'd experienced with an agency before."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">S</div>
+                <div>
+                  <strong>Sarah Chen</strong>
+                  <span>CEO, Aether Co.</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">"Our conversion rate doubled in the first month after launch. The team understood our customers better than we expected. Truly remarkable work."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">M</div>
+                <div>
+                  <strong>Marcus Webb</strong>
+                  <span>Founder, Vessel Market</span>
+                </div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <p class="testimonial-quote">"The brand film they produced for us won three industry awards. Working with Luminary feels like collaborating with artists who also happen to be strategists."</p>
+              <footer class="testimonial-author">
+                <div class="author-avatar" aria-hidden="true">A</div>
+                <div>
+                  <strong>Alicia Moreau</strong>
+                  <span>Creative Director, Nocturn Films</span>
+                </div>
+              </footer>
+            </blockquote>
+
+          </div>
+
+          <!-- Slider controls -->
+          <div class="slider-controls" aria-label="Testimonial navigation">
+            <button class="slider-btn" id="prev-btn" aria-label="Previous testimonial">←</button>
+            <div class="slider-dots" id="slider-dots" role="list"></div>
+            <button class="slider-btn" id="next-btn" aria-label="Next testimonial">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="contact section-pad" aria-label="Contact us">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left: text -->
+          <div class="contact-info">
+            <span class="section-label reveal-up">Get In Touch</span>
+            <h2 class="section-title reveal-up delay-1">Ready to build<br /><em>something great?</em></h2>
+            <p class="reveal-up delay-2">We take on a limited number of projects each quarter to ensure quality. Fill in the form and we'll get back to you within 24 hours.</p>
+
+            <ul class="contact-details reveal-up delay-3" aria-label="Contact information">
+              <li><strong>Email</strong><a href="mailto:hello@luminary.studio">hello@luminary.studio</a></li>
+              <li><strong>Phone</strong><a href="tel:+442071234567">+44 207 123 4567</a></li>
+              <li><strong>Office</strong><span>Shoreditch, London EC2A</span></li>
+            </ul>
+          </div>
+
+          <!-- Right: contact form with JS validation -->
+          <div class="contact-form-wrap reveal-up delay-2">
+            <form id="contact-form" novalidate aria-label="Contact form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                  <input type="text"  id="name"  name="name"  placeholder="Jane Smith"   required autocomplete="name" />
+                  <span class="field-error" role="alert" aria-live="polite"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="jane@company.com" required autocomplete="email" />
+                  <span class="field-error" role="alert" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service Interested In</label>
+                <select id="service" name="service">
+                  <option value="">— Select a service —</option>
+                  <option value="brand">Brand Identity</option>
+                  <option value="web">Web Design &amp; Dev</option>
+                  <option value="motion">Motion &amp; Animation</option>
+                  <option value="ux">UX Strategy</option>
+                  <option value="ecommerce">E-commerce</option>
+                  <option value="consulting">Creative Consulting</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Project Budget</label>
+                <select id="budget" name="budget">
+                  <option value="">— Select a budget range —</option>
+                  <option value="5-10k">£5k – £10k</option>
+                  <option value="10-25k">£10k – £25k</option>
+                  <option value="25-50k">£25k – £50k</option>
+                  <option value="50k+">£50k+</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell Us About Your Project <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Describe your project, goals, timeline..." required></textarea>
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                <span class="btn-text">Send Message</span>
+                <span class="btn-spinner" aria-hidden="true" hidden></span>
+              </button>
+
+              <!-- Success/error feedback -->
+              <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">Luminary<span>.</span></a>
+          <p>A boutique creative studio crafting digital experiences that leave a mark.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">⬡</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Dribbble">◕</a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Navigation</h4>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#testimonials">Clients</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-nav">
+          <h4>Services</h4>
+          <ul role="list">
+            <li><a href="#services">Brand Identity</a></li>
+            <li><a href="#services">Web Design</a></li>
+            <li><a href="#services">Motion Design</a></li>
+            <li><a href="#services">UX Strategy</a></li>
+            <li><a href="#services">E-commerce</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Contact</h4>
+          <ul role="list">
+            <li><a href="mailto:hello@luminary.studio">hello@luminary.studio</a></li>
+            <li><a href="tel:+442071234567">+44 207 123 4567</a></li>
+            <li><span>Shoreditch, London</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> Luminary Studio Ltd. All rights reserved.</p>
+        <p>Crafted with intention &amp; strong coffee.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
